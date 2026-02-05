@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+body{
+  background-color:rgb(227, 255, 254);
+}
+input{
+  width: 37%;
+}
